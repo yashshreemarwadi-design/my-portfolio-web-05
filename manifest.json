@@ -1,0 +1,8 @@
+{
+  "name": "My Portfolio App",
+  "short_name": "Portfolio",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#667eea"
+}
